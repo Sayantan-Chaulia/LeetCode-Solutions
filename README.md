@@ -7,6 +7,7 @@
 | [0009-palindrome-number](https://github.com/Sayantan-Chaulia/LeetCode-Solutions/tree/master/0009-palindrome-number) |
 | [0189-rotate-array](https://github.com/Sayantan-Chaulia/LeetCode-Solutions/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Sayantan-Chaulia/LeetCode-Solutions/tree/master/0268-missing-number) |
+| [2527-find-xor-beauty-of-array](https://github.com/Sayantan-Chaulia/LeetCode-Solutions/tree/master/2527-find-xor-beauty-of-array) |
 ## Array
 |  |
 | ------- |
@@ -23,6 +24,7 @@
 | [0283-move-zeroes](https://github.com/Sayantan-Chaulia/LeetCode-Solutions/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/Sayantan-Chaulia/LeetCode-Solutions/tree/master/0485-max-consecutive-ones) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Sayantan-Chaulia/LeetCode-Solutions/tree/master/0540-single-element-in-a-sorted-array) |
+| [2527-find-xor-beauty-of-array](https://github.com/Sayantan-Chaulia/LeetCode-Solutions/tree/master/2527-find-xor-beauty-of-array) |
 ## Two Pointers
 |  |
 | ------- |
@@ -47,6 +49,7 @@
 | ------- |
 | [0136-single-number](https://github.com/Sayantan-Chaulia/LeetCode-Solutions/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/Sayantan-Chaulia/LeetCode-Solutions/tree/master/0268-missing-number) |
+| [2527-find-xor-beauty-of-array](https://github.com/Sayantan-Chaulia/LeetCode-Solutions/tree/master/2527-find-xor-beauty-of-array) |
 ## Sorting
 |  |
 | ------- |
