@@ -48,6 +48,7 @@
 |  |
 | ------- |
 | [0136-single-number](https://github.com/Sayantan-Chaulia/LeetCode-Solutions/tree/master/0136-single-number) |
+| [0191-number-of-1-bits](https://github.com/Sayantan-Chaulia/LeetCode-Solutions/tree/master/0191-number-of-1-bits) |
 | [0268-missing-number](https://github.com/Sayantan-Chaulia/LeetCode-Solutions/tree/master/0268-missing-number) |
 | [2527-find-xor-beauty-of-array](https://github.com/Sayantan-Chaulia/LeetCode-Solutions/tree/master/2527-find-xor-beauty-of-array) |
 ## Sorting
@@ -62,6 +63,7 @@
 | ------- |
 | [0053-maximum-subarray](https://github.com/Sayantan-Chaulia/LeetCode-Solutions/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/Sayantan-Chaulia/LeetCode-Solutions/tree/master/0169-majority-element) |
+| [0191-number-of-1-bits](https://github.com/Sayantan-Chaulia/LeetCode-Solutions/tree/master/0191-number-of-1-bits) |
 ## Counting
 |  |
 | ------- |
